@@ -1,4 +1,5 @@
 # REQUIRED CHANGES
+
 # Edit next line to provide your own name.
 title: Suleman Ali | Professional Portfolio
 # Edit next line, replacing 'sulemanali303' with your github username
@@ -28,5 +29,6 @@ exclude:
 include:
   - .nojekyll
   - _data
+  - .well-known
 plugins:
   - jekyll-gist
