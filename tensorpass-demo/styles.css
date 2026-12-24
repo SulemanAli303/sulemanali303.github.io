@@ -1,0 +1,8 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:#f6f7fb;color:#172033;line-height:1.55}
+header,main,footer{max-width:960px;margin:auto;padding:24px}header{padding-top:48px}.eyebrow{letter-spacing:.08em;text-transform:uppercase;color:#5b5bd6;font-weight:700}
+h1{font-size:clamp(2rem,6vw,4rem);line-height:1.05;margin:.2em 0}.notice,.answer,section{background:white;border:1px solid #dde2f0;border-radius:18px;padding:20px}
+main{display:grid;gap:20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.card{border:1px solid #e4e7f2;border-radius:14px;padding:16px}.price{font-weight:800;color:#3434a8}
+button{border:0;border-radius:999px;background:#3434a8;color:white;padding:11px 18px;font-weight:700;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #9a9aff;outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.chips button,.secondary{background:#e9eaff;color:#24247a}.row{display:flex;gap:10px}input{flex:1;min-width:0;padding:12px;border:1px solid #bfc6da;border-radius:12px;font:inherit}
+#status{min-height:1.6em;margin:12px 0;color:#555}.answer{border-left:6px solid #3434a8}.error{border-left-color:#b42318;color:#7a271a}footer{color:#667085;font-size:.9rem}
+@media(max-width:560px){.row{flex-direction:column}button{width:100%}.chips button{width:auto}}
